@@ -7,3 +7,6 @@
 [submodule "amigoscode-courses"]
 	path = amigoscode-courses
 	url = git@github:demonDzerjinsky/amigoscode-courses.git
+[submodule "core-dumped"]
+	path = core-dumped
+	url = git@github:demonDzerjinsky/core-dumped.git
