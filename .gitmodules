@@ -4,3 +4,6 @@
 [submodule "multi-threading"]
 	path = multi-threading
 	url = git@github:demonDzerjinsky/multi-threading.git
+[submodule "amigoscode-courses"]
+	path = amigoscode-courses
+	url = git@github:demonDzerjinsky/amigoscode-courses.git
