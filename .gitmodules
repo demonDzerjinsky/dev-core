@@ -10,3 +10,6 @@
 [submodule "core-dumped"]
 	path = core-dumped
 	url = git@github:demonDzerjinsky/core-dumped.git
+[submodule "leet"]
+	path = leet
+	url = git@github:demonDzerjinsky/leet.git
